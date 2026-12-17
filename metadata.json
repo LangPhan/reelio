@@ -1,0 +1,6 @@
+{
+  "name": "Reelio Studio",
+  "description": "AI Video Studio tạo video review dọc 15–60 giây tự động từ link sản phẩm Shopee & TikTok Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
